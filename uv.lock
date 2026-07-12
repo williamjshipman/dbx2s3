@@ -234,22 +234,22 @@ dependencies = [
 requires-dist = [
     { name = "azure-storage-blob", specifier = ">=12.28.0" },
     { name = "boto3", specifier = ">=1.43.2" },
-    { name = "dropbox", specifier = ">=12.0.2" },
+    { name = "dropbox", specifier = ">=12.1.0" },
     { name = "python-dotenv", specifier = ">=1.2.2" },
 ]
 
 [[package]]
 name = "dropbox"
-version = "12.0.2"
+version = "12.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "requests" },
     { name = "six" },
     { name = "stone" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9e/56/ac085f58e8e0d0bcafdf98c2605e454ac946e3d0c72679669ae112dc30be/dropbox-12.0.2.tar.gz", hash = "sha256:50057fd5ad5fcf047f542dfc6747a896e7ef982f1b5f8500daf51f3abd609962", size = 560236, upload-time = "2024-06-03T16:45:30.448Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/60/98/5b144054aeec6aa42be85d59fdd092b8406950a3a9866cf7ab1ebcd0585f/dropbox-12.1.0.tar.gz", hash = "sha256:8d0a24af75ab8a384902264690504572183078e710a253a8745369f27487c4b3", size = 558544, upload-time = "2026-07-10T04:51:33.015Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2d/de/95d8204d9a20fbdb353c5f8e4229b0fcb90f22b96f8246ff1f47c8a45fd5/dropbox-12.0.2-py3-none-any.whl", hash = "sha256:c5b7e9c2668adb6b12dcecd84342565dc50f7d35ab6a748d155cb79040979d1c", size = 572076, upload-time = "2024-06-03T16:45:28.153Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/47/c3a2ce147f48ea4620eacbc08839b0ae50f200c5b0223669557e0fa049c5/dropbox-12.1.0-py3-none-any.whl", hash = "sha256:fc3cb59f57d2bcf0fd571ca4390e17c038f78179791788d91420ff236159b023", size = 572299, upload-time = "2026-07-10T04:51:31.318Z" },
 ]
 
 [[package]]
